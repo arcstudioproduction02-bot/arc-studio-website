@@ -262,6 +262,14 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1475762264505835');
 fbq('track', 'PageView');
+document.addEventListener('click', function(event) {
+  var link = event.target.closest && event.target.closest('a[href]');
+  if (!link) return;
+  var href = link.getAttribute('href') || '';
+  if (/^(?:mailto:|tel:)|^https?:\/\/(?:wa\.me|m\.me)\//i.test(href)) {
+    fbq('track', 'Contact');
+  }
+});
 </script>
 <!-- End Meta Pixel Code --></head>
 <body><noscript><img height="1" width="1" style="display:none"
@@ -287,7 +295,7 @@ src="https://www.facebook.com/tr?id=1475762264505835&ev=PageView&noscript=1"
 <ul id="menu">
 <li><a href="#top">Home</a></li><li><a href="#works">Our Works</a></li><li><a href="#services">Services</a></li><li><a href="#about">About Us</a></li><li><a href="#contact">Contact</a></li>
 <li class="ctl"><button class="tg glass" id="tg" aria-label="Switch between light and dark theme"><svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button></li>
-<li><a class="btn" data-msg href="https://m.me/arcstudioproduction" target="_blank" rel="noopener">Let’s Collaborate</a></li>
+<li><a class="btn" data-msg href="https://wa.me/8801609223775" target="_blank" rel="noopener">Let’s Collaborate</a></li>
 </ul>
 </nav>
 </div>
@@ -433,7 +441,7 @@ src="https://www.facebook.com/tr?id=1475762264505835&ev=PageView&noscript=1"
 </div>
 </footer>
 
-<aside aria-label="Quick contact"><a class="fab glass" id="fab" href="https://m.me/arcstudioproduction" target="_blank" rel="noopener">Let’s Collaborate</a></aside>
+<aside aria-label="Quick contact"><a class="fab glass" id="fab" href="https://wa.me/8801609223775" target="_blank" rel="noopener">Let’s Collaborate</a></aside>
 <dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><span class="st" id="ds"></span><p id="dd"></p><p id="dg" lang="bn" hidden></p><p id="dy"></p><div id="di" class="dimg" role="img" hidden></div><p id="dcp" class="fine" hidden></p><p id="dk"></p><div class="acts" style="margin:0"><a class="btn" data-msg href="https://m.me/arcstudioproduction" target="_blank" rel="noopener">Message the studio</a><button class="btn o" id="dc" style="color:var(--br)">Close</button><button class="btn o" id="dp" aria-label="Previous project" style="color:var(--br)">←</button><button class="btn o" id="dn" aria-label="Next project" style="color:var(--br)">→</button></div></dialog>
 
 <script>
