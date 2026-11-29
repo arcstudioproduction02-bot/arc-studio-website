@@ -261,7 +261,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1475762264505835');
-fbq('track', 'PageView');
+fbq('track', 'PageView'); fbq('track', 'ViewContent', {content_name: 'ARC Studio landing page', content_category: 'Landing page'});
 document.addEventListener('click', function(event) {
   var link = event.target.closest && event.target.closest('a[href]');
   if (!link) return;
